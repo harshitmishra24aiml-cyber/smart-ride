@@ -1,6 +1,6 @@
 
 import "./PassengerView.css";
-import autoInterior from "./assets/auto-interior.png";
+import autoInterior from "./auto-interior.png";
 
 export default function PassengerView({
   advertisement,
