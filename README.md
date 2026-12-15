@@ -101,6 +101,19 @@ Visit:
 http://localhost:5173
 ```
 
+# 🛺 SMART RIDE
+
+## 🌐 Live Demo
+
+**Try SMART RIDE here:**
+
+https://smart-ride-ejhw.onrender.com
+
+**GitHub Repository:**  
+https://github.com/harshitmishra24aiml-cyber/smart-ride
+
+---
+
 ## 🔄 How It Works
 
 1. A merchant registers their business.
