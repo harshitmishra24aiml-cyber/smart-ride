@@ -1,0 +1,356 @@
+
+.passenger-section {
+  margin-top: 30px;
+  padding: 24px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #192e4d, #0c192d);
+  border: 1px solid rgba(56,189,248,.3);
+  color: white;
+  text-align: left;
+}
+
+.passenger-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.passenger-heading h2 {
+  color: #72d5ff;
+  margin: 0 0 8px;
+}
+
+.passenger-heading p {
+  color: #a9bfdc;
+  margin: 0;
+}
+
+.live-badge, .waiting-badge {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 9px 12px;
+  border-radius: 20px;
+  background: #123e32;
+  color: #4ade80;
+}
+
+.waiting-badge {
+  background: #293b56;
+  color: #a9bfdc;
+}
+
+.auto-scene {
+  max-width: 850px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #0a1729;
+  border: 3px solid #385575;
+  box-shadow: 0 20px 45px #0008;
+}
+
+.auto-roof {
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(90deg, #e9a72e, #ffd36b, #d88b19);
+  color: #172033;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+.auto-interior {
+  min-height: 340px;
+  padding: 25px;
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 12px;
+  background:
+    radial-gradient(ellipse at center, #294a69, #102238 75%);
+}
+
+.auto-driver, .passenger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+
+.driver-head, .passenger-head {
+  font-size: 57px;
+  filter: drop-shadow(0 5px 5px #0008);
+}
+
+.driver-body, .passenger-body {
+  background: linear-gradient(145deg, #315b83, #132a47);
+  padding: 22px 12px;
+  border-radius: 14px;
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+  border: 1px solid #6da4d1;
+}
+
+.passenger-body {
+  background: linear-gradient(145deg, #087ca8, #123b75);
+}
+
+.ad-screen-mount {
+  width: min(48%, 360px);
+  z-index: 3;
+  text-align: center;
+}
+
+.digital-screen {
+  min-height: 180px;
+  overflow: hidden;
+  border: 7px solid #263d57;
+  border-radius: 12px;
+  background: #020817;
+  box-shadow:
+    0 0 22px #20baff55,
+    inset 0 0 20px #000;
+}
+
+.screen-idle {
+  padding: 25px 12px;
+  background: radial-gradient(circle, #174e87, #07172b);
+}
+
+.screen-idle span {
+  color: #5dd4ff;
+  font-weight: 900;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.screen-idle h3 {
+  font-size: 20px;
+}
+
+.screen-idle p {
+  font-size: 11px;
+  color: #c4dcf5;
+}
+
+.screen-ad {
+  position: relative;
+  height: 180px;
+}
+
+.screen-ad img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #07172b;
+}
+
+.screen-ad-details {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  background: #07172bea;
+  color: white;
+  font-size: 12px;
+}
+
+.screen-ad-details span {
+  color: #67e8a5;
+  font-weight: 900;
+}
+
+.screen-label {
+  display: block;
+  margin-top: 12px;
+  color: #65d7ff;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.auto-bottom {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  background: #071222;
+  color: #77caff;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.passenger-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.passenger-info > div {
+  padding: 15px;
+  border-radius: 10px;
+  background: #10243e;
+}
+
+.passenger-info strong {
+  color: #65d7ff;
+}
+
+.passenger-info p {
+  color: #a9bfdc;
+  font-size: 12px;
+}
+
+@media(max-width: 600px) {
+  .auto-interior {
+    min-height: 270px;
+    padding: 12px 5px;
+  }
+
+  .driver-head, .passenger-head {
+    font-size: 35px;
+  }
+
+  .digital-screen {
+    min-height: 130px;
+  }
+
+  .screen-ad {
+    height: 130px;
+  }
+
+  .screen-idle {
+    padding: 15px 5px;
+  }
+
+  .screen-idle h3 {
+    font-size: 14px;
+  }
+}
+
+/* REALISTIC AUTO INTERIOR */
+
+.real-auto-scene {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #071222;
+  border: 2px solid #345575;
+  box-shadow: 0 15px 40px rgba(0,0,0,.4);
+}
+
+.auto-background {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* DIGITAL SCREEN ON DRIVER SEAT */
+
+.physical-ad-screen {
+  position: absolute;
+  left: 41%;
+  top: 70%;
+  width: 26%;
+  height: 23%;
+  padding: 5px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #65798c, #101923);
+  border: 2px solid #91a9bb;
+  box-shadow:
+    0 0 15px rgba(56,189,248,.55),
+    0 8px 15px rgba(0,0,0,.7);
+  overflow: hidden;
+}
+
+.physical-ad-content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: #061426;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.physical-ad-content > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.physical-ad-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 5px;
+  background: rgba(0,0,0,.85);
+  color: white;
+  font-size: clamp(7px, 1vw, 12px);
+}
+
+.physical-ad-caption span {
+  color: #4ade80;
+  font-weight: 800;
+}
+
+.physical-screen-idle {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, #073b69, #07172b);
+  color: white;
+  padding: 4px;
+}
+
+.physical-screen-idle span {
+  color: #38bdf8;
+  font-size: clamp(7px, 1vw, 12px);
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.physical-screen-idle h3 {
+  font-size: clamp(9px, 1.5vw, 17px);
+  margin: 6px 0;
+}
+
+.physical-screen-idle p {
+  font-size: clamp(6px, .9vw, 10px);
+  margin: 0;
+}
+
+.screen-mount-label {
+  text-align: center;
+  padding: 10px;
+  background: #101f34;
+  color: #67d5ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+@media(max-width: 600px) {
+  .physical-ad-screen {
+    padding: 2px;
+    border-radius: 5px;
+  }
+}
